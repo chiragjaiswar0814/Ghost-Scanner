@@ -1,0 +1,309 @@
+Ghost Scanner Report — 2026-04-10T18:58:48
+============================================================
+
+STEALTH PROCESSES
+----------------------------------------
+  None detected.
+
+NAME MISMATCHES
+----------------------------------------
+  PID     88  <unnamed>                          
+
+FULL INVENTORY
+----------------------------------------
+  PID  Name                                  psutil    EnumProc    WMI    Status
+    0  System Idle Process                   Y         N           Y      OK
+    4  System                                Y         Y           Y      OK
+   88  <unnamed>                             Y         Y           Y      NAME-MISMATCH
+  156  Registry                              Y         Y           Y      OK
+  340  wininit.exe                           Y         Y           Y      OK
+  564  smss.exe                              Y         Y           Y      OK
+  584  services.exe                          Y         Y           Y      OK
+  660  LsaIso.exe                            Y         Y           Y      OK
+  844  csrss.exe                             Y         Y           Y      OK
+  932  svchost.exe                           Y         Y           Y      OK
+  936  csrss.exe                             Y         Y           Y      OK
+ 1040  lsass.exe                             Y         Y           Y      OK
+ 1100  svchost.exe                           Y         Y           Y      OK
+ 1168  svchost.exe                           Y         Y           Y      OK
+ 1196  fontdrvhost.exe                       Y         Y           Y      OK
+ 1284  winlogon.exe                          Y         Y           Y      OK
+ 1308  svchost.exe                           Y         Y           Y      OK
+ 1380  svchost.exe                           Y         Y           Y      OK
+ 1404  fontdrvhost.exe                       Y         Y           Y      OK
+ 1468  svchost.exe                           Y         Y           Y      OK
+ 1488  svchost.exe                           Y         Y           Y      OK
+ 1524  svchost.exe                           Y         Y           Y      OK
+ 1560  svchost.exe                           Y         Y           Y      OK
+ 1580  dwm.exe                               Y         Y           Y      OK
+ 1652  svchost.exe                           Y         Y           Y      OK
+ 1664  ApplicationFrameHost.exe              Y         Y           Y      OK
+ 1704  msedgewebview2.exe                    Y         Y           Y      OK
+ 1736  svchost.exe                           Y         Y           Y      OK
+ 1744  msedgewebview2.exe                    Y         Y           Y      OK
+ 1748  msedgewebview2.exe                    Y         Y           Y      OK
+ 1788  svchost.exe                           Y         Y           Y      OK
+ 1904  svchost.exe                           Y         Y           Y      OK
+ 1940  Microsoft.Media.Player.exe            Y         Y           Y      OK
+ 1984  svchost.exe                           Y         Y           Y      OK
+ 2072  svchost.exe                           Y         Y           Y      OK
+ 2092  svchost.exe                           Y         Y           Y      OK
+ 2144  svchost.exe                           Y         Y           Y      OK
+ 2164  MemCompression                        Y         Y           Y      OK
+ 2208  RuntimeBroker.exe                     Y         Y           Y      OK
+ 2256  svchost.exe                           Y         Y           Y      OK
+ 2304  svchost.exe                           Y         Y           Y      OK
+ 2316  OmenCap.exe                           Y         Y           Y      OK
+ 2408  QcShm.exe                             Y         Y           Y      OK
+ 2444  svchost.exe                           Y         Y           Y      OK
+ 2464  explorer.exe                          Y         Y           Y      OK
+ 2472  SynTPEnhService.exe                   Y         Y           Y      OK
+ 2500  svchost.exe                           Y         Y           Y      OK
+ 2532  svchost.exe                           Y         Y           Y      OK
+ 2552  ShellExperienceHost.exe               Y         Y           Y      OK
+ 2656  NVDisplay.Container.exe               Y         Y           Y      OK
+ 2692  svchost.exe                           Y         Y           Y      OK
+ 2708  svchost.exe                           Y         Y           Y      OK
+ 2724  svchost.exe                           Y         Y           Y      OK
+ 2748  atiesrxx.exe                          Y         Y           Y      OK
+ 2812  svchost.exe                           Y         Y           Y      OK
+ 2864  svchost.exe                           Y         Y           Y      OK
+ 2940  svchost.exe                           Y         Y           Y      OK
+ 2948  svchost.exe                           Y         Y           Y      OK
+ 2956  atieclxx.exe                          Y         Y           Y      OK
+ 2964  svchost.exe                           Y         Y           Y      OK
+ 2972  Windsurf.exe                          Y         Y           Y      OK
+ 3016  svchost.exe                           Y         Y           Y      OK
+ 3108  svchost.exe                           Y         Y           Y      OK
+ 3116  svchost.exe                           Y         Y           Y      OK
+ 3124  TouchpointAnalyticsClientService.exe  Y         Y           Y      OK
+ 3132  DiagsCap.exe                          Y         Y           Y      OK
+ 3140  SysInfoCap.exe                        Y         Y           Y      OK
+ 3148  NetworkCap.exe                        Y         Y           Y      OK
+ 3156  AppHelperCap.exe                      Y         Y           Y      OK
+ 3392  svchost.exe                           Y         Y           Y      OK
+ 3420  RuntimeBroker.exe                     Y         Y           Y      OK
+ 3608  NVDisplay.Container.exe               Y         Y           Y      OK
+ 3756  svchost.exe                           Y         Y           Y      OK
+ 3960  mfemms.exe                            Y         Y           Y      OK
+ 4040  msedgewebview2.exe                    Y         Y           Y      OK
+ 4068  svchost.exe                           Y         Y           Y      OK
+ 4104  msedge.exe                            Y         Y           Y      OK
+ 4108  MMSSHOST.exe                          Y         Y           Y      OK
+ 4272  WmiPrvSE.exe                          Y         Y           Y      OK
+ 4276  mfevtps.exe                           Y         Y           Y      OK
+ 4308  svchost.exe                           Y         Y           Y      OK
+ 4372  ProtectedModuleHost.exe               Y         Y           Y      OK
+ 4460  svchost.exe                           Y         Y           Y      OK
+ 4468  svchost.exe                           Y         Y           Y      OK
+ 4476  svchost.exe                           Y         Y           Y      OK
+ 4612  svchost.exe                           Y         Y           Y      OK
+ 4728  svchost.exe                           Y         Y           Y      OK
+ 4736  svchost.exe                           Y         Y           Y      OK
+ 4800  SearchFilterHost.exe                  Y         Y           Y      OK
+ 4856  svchost.exe                           Y         Y           Y      OK
+ 4940  unsecapp.exe                          Y         Y           Y      OK
+ 5048  RuntimeBroker.exe                     Y         Y           Y      OK
+ 5124  svchost.exe                           Y         Y           Y      OK
+ 5176  svchost.exe                           Y         Y           Y      OK
+ 5300  spoolsv.exe                           Y         Y           Y      OK
+ 5308  wlanext.exe                           Y         Y           Y      OK
+ 5352  conhost.exe                           Y         Y           Y      OK
+ 5452  svchost.exe                           Y         Y           Y      OK
+ 5532  svchost.exe                           Y         Y           Y      OK
+ 5540  ibtsiva.exe                           Y         Y           Y      OK
+ 5548  AppleMobileDeviceService.exe          Y         Y           Y      OK
+ 5556  mDNSResponder.exe                     Y         Y           Y      OK
+ 5564  nssm.exe                              Y         Y           Y      OK
+ 5572  HPPrintScanDoctorService.exe          Y         Y           Y      OK
+ 5580  GameInputRedistService.exe            Y         Y           Y      OK
+ 5588  svchost.exe                           Y         Y           Y      OK
+ 5596  DtsApo4Service.exe                    Y         Y           Y      OK
+ 5604  svchost.exe                           Y         Y           Y      OK
+ 5640  OfficeClickToRun.exe                  Y         Y           Y      OK
+ 5652  svchost.exe                           Y         Y           Y      OK
+ 5664  svchost.exe                           Y         Y           Y      OK
+ 5712  SystemSettings.exe                    Y         Y           Y      OK
+ 5732  ModuleCoreService.exe                 Y         Y           Y      OK
+ 5748  HPCommRecovery.exe                    Y         Y           Y      OK
+ 5780  ModuleCoreService.exe                 Y         Y           Y      OK
+ 5812  mongod.exe                            Y         Y           Y      OK
+ 5860  nvcontainer.exe                       Y         Y           Y      OK
+ 5892  PEFService.exe                        Y         Y           Y      OK
+ 5912  svchost.exe                           Y         Y           Y      OK
+ 5916  RtkAudUService64.exe                  Y         Y           Y      OK
+ 5932  svchost.exe                           Y         Y           Y      OK
+ 5940  svchost.exe                           Y         Y           Y      OK
+ 5948  spacedeskService.exe                  Y         Y           Y      OK
+ 5960  sqlwriter.exe                         Y         Y           Y      OK
+ 5972  Surfshark.Service.exe                 Y         Y           Y      OK
+ 5996  svchost.exe                           Y         Y           Y      OK
+ 6008  svchost.exe                           Y         Y           Y      OK
+ 6044  wslservice.exe                        Y         Y           Y      OK
+ 6056  expressvpnd.exe                       Y         Y           Y      OK
+ 6140  svchost.exe                           Y         Y           Y      OK
+ 6284  svchost.exe                           Y         Y           Y      OK
+ 6416  conhost.exe                           Y         Y           Y      OK
+ 6424  smartscreen.exe                       Y         Y           Y      OK
+ 6500  pg_ctl.exe                            Y         Y           Y      OK
+ 6776  svchost.exe                           Y         Y           Y      OK
+ 6876  powershell.exe                        Y         Y           Y      OK
+ 6944  svchost.exe                           Y         Y           Y      OK
+ 7268  postgres.exe                          Y         Y           Y      OK
+ 7284  conhost.exe                           Y         Y           Y      OK
+ 7316  ModuleCoreService.exe                 Y         Y           Y      OK
+ 7376  conhost.exe                           Y         Y           Y      OK
+ 7672  postgres.exe                          Y         Y           Y      OK
+ 7808  Windsurf.exe                          Y         Y           Y      OK
+ 7864  postgres.exe                          Y         Y           Y      OK
+ 7872  postgres.exe                          Y         Y           Y      OK
+ 7880  postgres.exe                          Y         Y           Y      OK
+ 7888  postgres.exe                          Y         Y           Y      OK
+ 7896  postgres.exe                          Y         Y           Y      OK
+ 8080  dllhost.exe                           Y         Y           Y      OK
+ 8268  mcafee-security-ft.exe                Y         Y           Y      OK
+ 8276  nvcontainer.exe                       Y         Y           Y      OK
+ 8364  SearchIndexer.exe                     Y         Y           Y      OK
+ 8404  gamingservicesnet.exe                 Y         Y           Y      OK
+ 8408  GameInputRedistService.exe            Y         Y           Y      OK
+ 8436  spacedeskServiceTray.exe              Y         Y           Y      OK
+ 8520  gamingservices.exe                    Y         Y           Y      OK
+ 8580  msedgewebview2.exe                    Y         Y           Y      OK
+ 8940  SynTPEnh.exe                          Y         Y           Y      OK
+ 9000  svchost.exe                           Y         Y           Y      OK
+ 9368  ctfmon.exe                            Y         Y           Y      OK
+ 9464  MsMpEng.exe                           Y         Y           Y      OK
+ 9732  Windsurf.exe                          Y         Y           Y      OK
+ 9768  nvcontainer.exe                       Y         Y           Y      OK
+ 9796  sihost.exe                            Y         Y           Y      OK
+ 9852  svchost.exe                           Y         Y           Y      OK
+ 9936  svchost.exe                           Y         Y           Y      OK
+ 9948  svchost.exe                           Y         Y           Y      OK
+10048  OverlayHelper.exe                     Y         Y           Y      OK
+10064  svchost.exe                           Y         Y           Y      OK
+10096  SystemOptimizer.exe                   Y         Y           Y      OK
+10128  msedgewebview2.exe                    Y         Y           Y      OK
+10140  taskhostw.exe                         Y         Y           Y      OK
+10148  OmenInstallMonitor.exe                Y         Y           Y      OK
+10232  McCSPServiceHost.exe                  Y         Y           Y      OK
+10308  svchost.exe                           Y         Y           Y      OK
+10392  svchost.exe                           Y         Y           Y      OK
+10400  MusNotifyIcon.exe                     Y         Y           Y      OK
+10480  Windsurf.exe                          Y         Y           Y      OK
+10492  svchost.exe                           Y         Y           Y      OK
+10512  Windsurf.exe                          Y         Y           Y      OK
+10580  language_server_windows_x64.exe       Y         Y           Y      OK
+10636  svchost.exe                           Y         Y           Y      OK
+10736  SearchApp.exe                         Y         Y           Y      OK
+10764  conhost.exe                           Y         Y           Y      OK
+10804  svchost.exe                           Y         Y           Y      OK
+10860  svchost.exe                           Y         Y           Y      OK
+10864  AggregatorHost.exe                    Y         Y           Y      OK
+10888  svchost.exe                           Y         Y           Y      OK
+10964  svchost.exe                           Y         Y           Y      OK
+10980  sqlceip.exe                           Y         Y           Y      OK
+10984  RtkAudUService64.exe                  Y         Y           Y      OK
+11044  svchost.exe                           Y         Y           Y      OK
+11228  svchost.exe                           Y         Y           Y      OK
+11244  msedgewebview2.exe                    Y         Y           Y      OK
+11280  powershell.exe                        Y         Y           Y      OK
+11316  dllhost.exe                           Y         Y           Y      OK
+11388  msedgewebview2.exe                    Y         Y           Y      OK
+11436  svchost.exe                           Y         Y           Y      OK
+11468  powershell.exe                        Y         Y           Y      OK
+11560  conhost.exe                           Y         Y           Y      OK
+11968  StartMenuExperienceHost.exe           Y         Y           Y      OK
+12024  taskhostw.exe                         Y         Y           Y      OK
+12084  conhost.exe                           Y         Y           Y      OK
+12116  RuntimeBroker.exe                     Y         Y           Y      OK
+12144  msedge.exe                            Y         Y           Y      OK
+12332  Windsurf.exe                          Y         Y           Y      OK
+12424  svchost.exe                           Y         Y           Y      OK
+12556  svchost.exe                           Y         Y           Y      OK
+12764  uihost.exe                            Y         Y           Y      OK
+13268  HP.JumpStarts.exe                     Y         Y           Y      OK
+13364  svchost.exe                           Y         Y           Y      OK
+13592  conhost.exe                           Y         Y           Y      OK
+13664  svchost.exe                           Y         Y           Y      OK
+13672  WmiPrvSE.exe                          Y         Y           Y      OK
+13716  RuntimeBroker.exe                     Y         Y           Y      OK
+14000  PhoneExperienceHost.exe               Y         Y           Y      OK
+14004  msedge.exe                            Y         Y           Y      OK
+14036  WhatsApp.Root.exe                     Y         Y           Y      OK
+14280  NisSrv.exe                            Y         Y           Y      OK
+14600  RuntimeBroker.exe                     Y         Y           Y      OK
+14648  TextInputHost.exe                     Y         Y           Y      OK
+14668  Windsurf.exe                          Y         Y           Y      OK
+14676  msedge.exe                            Y         Y           Y      OK
+14820  SecurityHealthSystray.exe             Y         Y           Y      OK
+14860  SecurityHealthService.exe             Y         Y           Y      OK
+14932  RtkAudUService64.exe                  Y         Y           Y      OK
+14948  RuntimeBroker.exe                     Y         Y           Y      OK
+15072  msedge.exe                            Y         Y           Y      OK
+15104  CCXProcess.exe                        Y         Y           Y      OK
+15120  node.exe                              Y         Y           Y      OK
+15136  conhost.exe                           Y         Y           Y      OK
+15148  elevation_service.exe                 Y         Y           Y      OK
+15224  msedge.exe                            Y         Y           Y      OK
+15280  msedge.exe                            Y         Y           Y      OK
+15388  msedge.exe                            Y         Y           Y      OK
+15424  msedge.exe                            Y         Y           Y      OK
+15668  AdobeIPCBroker.exe                    Y         Y           Y      OK
+15700  HPSystemEventUtilityHost.exe          Y         Y           Y      OK
+15716  msedge.exe                            Y         Y           Y      OK
+15904  svchost.exe                           Y         Y           Y      OK
+16028  RuntimeBroker.exe                     Y         Y           Y      OK
+16040  TranslucentTB.exe                     Y         Y           Y      OK
+16112  RuntimeBroker.exe                     Y         Y           Y      OK
+16168  msedgewebview2.exe                    Y         Y           Y      OK
+16196  msedgewebview2.exe                    Y         Y           Y      OK
+16272  XboxPcAppFT.exe                       Y         Y           Y      OK
+16536  RuntimeBroker.exe                     Y         Y           Y      OK
+16616  UserOOBEBroker.exe                    Y         Y           Y      OK
+16684  svchost.exe                           Y         Y           Y      OK
+16728  python.exe                            Y         Y           Y      OK
+16812  m365copilot_autostarter.exe           Y         Y           Y      OK
+16896  svchost.exe                           Y         Y           Y      OK
+17008  msedgewebview2.exe                    Y         Y           Y      OK
+17276  LockApp.exe                           Y         Y           Y      OK
+17300  SearchApp.exe                         Y         Y           Y      OK
+17492  svchost.exe                           Y         Y           Y      OK
+17632  msedgewebview2.exe                    Y         Y           Y      OK
+17836  HPSystemEventUtilityBackground.exe    Y         Y           Y      OK
+17956  servicehost.exe                       Y         Y           Y      OK
+18008  mcapexe.exe                           Y         Y           Y      OK
+18112  McPvTray.exe                          Y         Y           Y      OK
+18196  MfeAVSvc.exe                          Y         Y           Y      OK
+18572  mcshield.exe                          Y         Y           Y      OK
+18668  RuntimeBroker.exe                     Y         Y           Y      OK
+19156  McUICnt.exe                           Y         Y           Y      OK
+19160  HPMediaNetwork.exe                    Y         Y           Y      OK
+19228  unsecapp.exe                          Y         Y           Y      OK
+19288  msedge.exe                            Y         Y           Y      OK
+19692  HPAudioSwitch.exe                     Y         Y           Y      OK
+19928  mcafee-security.exe                   Y         Y           Y      OK
+20080  MpDefenderCoreService.exe             Y         Y           Y      OK
+20084  CalculatorApp.exe                     Y         Y           Y      OK
+20192  Windsurf.exe                          Y         Y           Y      OK
+20300  svchost.exe                           Y         Y           Y      OK
+20364  sqlservr.exe                          Y         Y           Y      OK
+20528  svchost.exe                           Y         Y           Y      OK
+20536  svchost.exe                           Y         Y           Y      OK
+20660  dasHost.exe                           Y         Y           Y      OK
+20796  conhost.exe                           Y         Y           Y      OK
+21020  conhost.exe                           Y         Y           Y      OK
+21304  OneDrive.Sync.Service.exe             Y         Y           Y      OK
+21528  msedgewebview2.exe                    Y         Y           Y      OK
+21588  msedge.exe                            Y         Y           Y      OK
+21616  msedge.exe                            Y         Y           Y      OK
+21784  CompPkgSrv.exe                        Y         Y           Y      OK
+21828  svchost.exe                           Y         Y           Y      OK
+22036  msedge.exe                            Y         Y           Y      OK
+22428  msedge.exe                            Y         Y           Y      OK
+22552  SearchProtocolHost.exe                Y         Y           Y      OK
+22588  Windsurf.exe                          Y         Y           Y      OK
+22632  Windsurf.exe                          Y         Y           Y      OK
+22728  Windsurf.exe                          Y         Y           Y      OK
+22896  conhost.exe                           Y         Y           Y      OK
+23180  Windsurf.exe                          Y         Y           Y      OK
+23232  powershell.exe                        Y         Y           Y      OK
